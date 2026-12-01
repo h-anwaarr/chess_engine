@@ -50,20 +50,6 @@ gcc src/*.c -o bin/chess.exe -lraylib -lopengl32 -lgdi32 -lwinmm
 ./bin/chess.exe
 ```
 
-## What I'm doing next
 
-1. **Piece textures.** Replace the letters on the pieces with real images.
-2. **Stockfish.** Let me play against Stockfish. The game starts `stockfish.exe` in the background and talks to it with text commands (the UCI protocol). I send the moves played so far and it answers with its best move. The idea is that the game keeps drawing while Stockfish thinks, so the window never freezes. Before that I need to clean up my code so that the human and the engine both move pieces with the same function.
-
-## Future goal: my own engine
-
-After Stockfish works, I want to write my own chess engine. I know it will be much weaker than Stockfish, but I want to understand how an engine works instead of only using one. My plan:
-
-1. A move generator that makes a list of all valid moves
-2. A simple evaluation: count the material (pawn 100, knight 320, bishop 330, rook 500, queen 900)
-3. Minimax search, depth 3 or 4
-4. Alpha-beta pruning to make it faster
-5. Try captures first, so the search skips more moves
-6. Small bonuses for good squares (like knights in the center)
 7. Better checkmate scoring
 
