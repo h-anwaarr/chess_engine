@@ -51,5 +51,4 @@ gcc src/*.c -o bin/chess.exe -lraylib -lopengl32 -lgdi32 -lwinmm
 ```
 
 
-7. Better checkmate scoring
 
