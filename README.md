@@ -1,4 +1,4 @@
-# chess_engine 0
+# chess_engine 1.0
 
 # Chess Game in C
 
